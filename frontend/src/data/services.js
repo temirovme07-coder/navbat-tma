@@ -1,0 +1,32 @@
+export const SERVICES = [
+  {
+    id: 'haircut',
+    name: 'Soch olish',
+    price: 50000,
+    priceLabel: "50,000 so'm",
+    durationMinutes: 30,
+    durationLabel: '30 daq',
+    description: 'Zamonaviy uslubda soch turmaklash va tekislash',
+    icon: 'scissors',
+  },
+  {
+    id: 'beard',
+    name: 'Soqol olish',
+    price: 30000,
+    priceLabel: "30,000 so'm",
+    durationMinutes: 20,
+    durationLabel: '20 daq',
+    description: 'Soqol shaklini chiqarish va parvarish qilish',
+    icon: 'user',
+  },
+  {
+    id: 'combo',
+    name: 'Kompleks',
+    price: 70000,
+    priceLabel: "70,000 so'm",
+    durationMinutes: 50,
+    durationLabel: '50 daq',
+    description: 'Soch olish + soqol tekislash (tejamkor paket)',
+    icon: 'sparkles',
+  },
+];
